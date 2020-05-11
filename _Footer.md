@@ -1,0 +1,1 @@
+(C) Valeri Rakitine
