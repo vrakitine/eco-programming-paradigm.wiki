@@ -1,3 +1,3 @@
 
-- [Home](https://github.com/vrakitine/eco-programming-paradigm.wiki.git)
+- [Home](https://github.com/vrakitine/eco-programming-paradigm.wiki)
 - [
